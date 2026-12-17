@@ -19,7 +19,7 @@ import java.util.List;
 public class CCreativeTab {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TAB = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Centaurus.MOD_ID);
 
-    public static String CREATIVE_TAB_TITLE = "itemGroup.centaurus";
+    public static String CREATIVE_TAB_TITLE = "itemGroup." + Centaurus.MOD_ID + ".mainTab";
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CENTAURUS = CREATIVE_MODE_TAB.register(Centaurus.MOD_ID, () ->
             CreativeModeTab.builder()
                     .title(Component.translatable(CREATIVE_TAB_TITLE))

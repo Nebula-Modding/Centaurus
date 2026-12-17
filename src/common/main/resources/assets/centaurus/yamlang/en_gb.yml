@@ -12,7 +12,7 @@ warning:
   .8: DO NOT EDIT THE JSON VERSION OF THIS FILE, PLEASE TRANSLATE THE YML FILE IN THE YAMLANG FOLDER INSTEAD
 
 ### Menus
-itemGroup.centaurus: Centaurus
+itemGroup.centaurus.mainTab: Centaurus
 
 ### Blocks
 block.centaurus:
@@ -77,23 +77,23 @@ block.centaurus:
   ## Body-Specific Blocks
   # Frigus
   frigian_grass_block: Frigian Grass Block
-  frigian_dirt: Frigian Dirt
-  frigian_dirt_path: Frigian Dirt Path
-  coarse_frigian_dirt: Coarse Frigian Dirt
-  frigian_farmland: Frigian Farmland
-  frigian_mud: Frigian Mud
-  packed_frigian_mud: Packed Frigian Mud
-  frigian_mud_bricks: Frigian Mud Bricks
-  frigian_mud_brick_stairs: Frigian Mud Brick Stairs
-  frigian_mud_brick_slab: Frigian Mud Brick Slab
-  frigian_mud_brick_wall: Frigian Mud Brick Wall
+  gastralith: Gastralith
+  gastralith_path: Gastralith Path
+  coarse_gastralith: Coarse Gastralith
+  gastralith_farmland: Gastralith Farmland
+  gastralith_mud: Gastralith Mud
+  packed_gastralith_mud: Packed Gastralith Mud
+  gastralith_mud_bricks: Gastralith Mud Bricks
+  gastralith_mud_brick_stairs: Gastralith Mud Brick Stairs
+  gastralith_mud_brick_slab: Gastralith Mud Brick Slab
+  gastralith_mud_brick_wall: Gastralith Mud Brick Wall
   frigian_short_grass: Frigian Short Grass
   vivian: Vivian
   potted_vivian: Potted Vivian
   wickul: Wickul
   potted_wickul: Potted Wickul
-  iceflower: Iceflower
-  potted_iceflower: Potted Iceflower
+  fristel: Fristel
+  potted_fristel: Potted Fristel
   # Karnis
   tumor: Tumour
   flesh_block: Block of Flesh
@@ -147,11 +147,6 @@ block.centaurus:
   permafrost_brick_stairs: Permafrost Brick Stairs
   permafrost_brick_slab: Permafrost Brick Slab
   permafrost_brick_wall: Permafrost Brick Wall
-  permafrost_tiles: Permafrost Tiles
-  cracked_permafrost_tiles: Cracked Permafrost Tiles
-  permafrost_tile_stairs: Permafrost Tile Stairs
-  permafrost_tile_slab: Permafrost Tile Slab
-  permafrost_tile_wall: Permafrost Tile Wall
   permafrost_pillar: Permafrost Pillar
   # Blueschist
   blueschist: Blueschist
@@ -379,125 +374,157 @@ block.centaurus:
   lutrum_amalgamate_block: Block of Lutrum Amalgamate
   raw_lutrum_block: Block of Raw Lutrum
   lutrum_sheet_metal: Lutrum Sheet Metal
-  lutrum_block: Block of Lutrum
-  chiseled_lutrum: Chiselled Lutrum
-  lutrum_grate: Lutrum Grate
-  lutrum_plating: Lutrum Plating
-  lutrum_plating_stairs: Lutrum Plating Stairs
-  lutrum_plating_slab: Lutrum Plating Slab
-  lutrum_plating_pressure_plate: Lutrum Plating Pressure Plate
-  lutrum_plating_button: Lutrum Plating Button
-  lutrum_window: Lutrum Window
-  lutrum_pillar: Lutrum Pillar
-  lutrum_bars: Lutrum Bars
-  lutrum_door: Lutrum Door
-  lutrum_trapdoor: Lutrum Trapdoor
-  lutrum_bulb: Lutrum Bulb
-  exposed_lutrum_sheet_metal: Exposed Lutrum Sheet Metal
-  exposed_lutrum_block: Exposed Lutrum
-  exposed_chiseled_lutrum: Exposed Chiselled Lutrum
-  exposed_lutrum_grate: Exposed Lutrum Grate
-  exposed_lutrum_plating: Exposed Lutrum Plating
-  exposed_lutrum_plating_stairs: Exposed Lutrum Plating Stairs
-  exposed_lutrum_plating_slab: Exposed Lutrum Plating Slab
-  exposed_lutrum_plating_pressure_plate: Exposed Lutrum Plating Pressure Plate
-  exposed_lutrum_plating_button: Exposed Lutrum Plating Button
-  exposed_lutrum_window: Exposed Lutrum Window
-  exposed_lutrum_pillar: Exposed Lutrum Pillar
-  exposed_lutrum_bars: Exposed Lutrum Bars
-  exposed_lutrum_door: Exposed Lutrum Door
-  exposed_lutrum_trapdoor: Exposed Lutrum Trapdoor
-  exposed_lutrum_bulb: Exposed Lutrum Bulb
-  weathered_lutrum_sheet_metal: Weathered Lutrum Sheet Metal
-  weathered_lutrum_block: Weathered Lutrum
-  weathered_chiseled_lutrum: Weathered Chiselled Lutrum
-  weathered_lutrum_grate: Weathered Lutrum Grate
-  weathered_lutrum_plating: Weathered Lutrum Plating
-  weathered_lutrum_plating_stairs: Weathered Lutrum Plating Stairs
-  weathered_lutrum_plating_slab: Weathered Lutrum Plating Slab
-  weathered_lutrum_plating_pressure_plate: Weathered Lutrum Plating Pressure Plate
-  weathered_lutrum_plating_button: Weathered Lutrum Plating Button
-  weathered_lutrum_window: Weathered Lutrum Window
-  weathered_lutrum_pillar: Weathered Lutrum Pillar
-  weathered_lutrum_bars: Weathered Lutrum Bars
-  weathered_lutrum_door: Weathered Lutrum Door
-  weathered_lutrum_trapdoor: Weathered Lutrum Trapdoor
-  weathered_lutrum_bulb: Weathered Lutrum Bulb
-  oxidized_lutrum_sheet_metal: Oxidised Lutrum Sheet Metal
-  oxidized_lutrum_block: Oxidised Lutrum
-  oxidized_chiseled_lutrum: Oxidised Chiselled Lutrum
-  oxidized_lutrum_grate: Oxidised Lutrum Grate
-  oxidized_lutrum_plating: Oxidised Lutrum Plating
-  oxidized_lutrum_plating_stairs: Oxidised Lutrum Plating Stairs
-  oxidized_lutrum_plating_slab: Oxidised Lutrum Plating Slab
-  oxidized_lutrum_plating_pressure_plate: Oxidised Lutrum Plating Pressure Plate
-  oxidized_lutrum_plating_button: Oxidised Lutrum Plating Button
-  oxidized_lutrum_window: Oxidised Lutrum Window
-  oxidized_lutrum_pillar: Oxidised Lutrum Pillar
-  oxidized_lutrum_bars: Oxidised Lutrum Bars
-  oxidized_lutrum_door: Oxidised Lutrum Door
-  oxidized_lutrum_trapdoor: Oxidised Lutrum Trapdoor
-  oxidized_lutrum_bulb: Oxidised Lutrum Bulb
   waxed_lutrum_sheet_metal: Waxed Lutrum Sheet Metal
-  waxed_lutrum_block: Waxed Block of Lutrum
-  waxed_chiseled_lutrum: Waxed Chiselled Lutrum
-  waxed_lutrum_grate: Waxed Lutrum Grate
-  waxed_lutrum_plating: Waxed Lutrum Plating
-  waxed_lutrum_plating_stairs: Waxed Lutrum Plating Stairs
-  waxed_lutrum_plating_slab: Waxed Lutrum Plating Slab
-  waxed_lutrum_plating_pressure_plate: Waxed Lutrum Plating Pressure Plate
-  waxed_lutrum_plating_button: Waxed Lutrum Plating Button
-  waxed_lutrum_window: Waxed Lutrum Window
-  waxed_lutrum_pillar: Waxed Lutrum Pillar
-  waxed_lutrum_bars: Waxed Lutrum Bars
-  waxed_lutrum_door: Waxed Lutrum Door
-  waxed_lutrum_trapdoor: Waxed Lutrum Trapdoor
-  waxed_lutrum_bulb: Waxed Lutrum Bulb
+  exposed_lutrum_sheet_metal: Exposed Lutrum Sheet Metal
   waxed_exposed_lutrum_sheet_metal: Waxed Exposed Lutrum Sheet Metal
-  waxed_exposed_lutrum_block: Waxed Exposed Lutrum
-  waxed_exposed_chiseled_lutrum: Waxed Exposed Chiselled Lutrum
-  waxed_exposed_lutrum_grate: Waxed Exposed Lutrum Grate
-  waxed_exposed_lutrum_plating: Waxed Exposed Lutrum Plating
-  waxed_exposed_lutrum_plating_stairs: Waxed Exposed Lutrum Plating Stairs
-  waxed_exposed_lutrum_plating_slab: Waxed Exposed Lutrum Plating Slab
-  waxed_exposed_lutrum_plating_pressure_plate: Waxed Exposed Lutrum Plating Pressure Plate
-  waxed_exposed_lutrum_plating_button: Waxed Exposed Lutrum Plating Button
-  waxed_exposed_lutrum_window: Waxed Exposed Lutrum Window
-  waxed_exposed_lutrum_pillar: Waxed Exposed Lutrum Pillar
-  waxed_exposed_lutrum_bars: Waxed Exposed Lutrum Bars
-  waxed_exposed_lutrum_door: Waxed Exposed Lutrum Door
-  waxed_exposed_lutrum_trapdoor: Waxed Exposed Lutrum Trapdoor
-  waxed_exposed_lutrum_bulb: Waxed Exposed Lutrum Bulb
+  weathered_lutrum_sheet_metal: Weathered Lutrum Sheet Metal
   waxed_weathered_lutrum_sheet_metal: Waxed Weathered Lutrum Sheet Metal
-  waxed_weathered_lutrum_block: Waxed Weathered Lutrum
-  waxed_weathered_chiseled_lutrum: Waxed Weathered Chiselled Lutrum
-  waxed_weathered_lutrum_grate: Waxed Weathered Lutrum Grate
-  waxed_weathered_lutrum_plating: Waxed Weathered Lutrum Plating
-  waxed_weathered_lutrum_plating_stairs: Waxed Weathered Lutrum Plating Stairs
-  waxed_weathered_lutrum_plating_slab: Waxed Weathered Lutrum Plating Slab
-  waxed_weathered_lutrum_plating_pressure_plate: Waxed Weathered Lutrum Plating Pressure Plate
-  waxed_weathered_lutrum_plating_button: Waxed Weathered Lutrum Plating Button
-  waxed_weathered_lutrum_window: Waxed Weathered Lutrum Window
-  waxed_weathered_lutrum_pillar: Waxed Weathered Lutrum Pillar
-  waxed_weathered_lutrum_bars: Waxed Weathered Lutrum Bars
-  waxed_weathered_lutrum_door: Waxed Weathered Lutrum Door
-  waxed_weathered_lutrum_trapdoor: Waxed Weathered Lutrum Trapdoor
-  waxed_weathered_lutrum_bulb: Waxed Weathered Lutrum Bulb
+  oxidized_lutrum_sheet_metal: Oxidised Lutrum Sheet Metal
   waxed_oxidized_lutrum_sheet_metal: Waxed Oxidised Lutrum Sheet Metal
+  lutrum_block: Block of Lutrum
+  waxed_lutrum_block: Waxed Block of Lutrum
+  exposed_lutrum_block: Exposed Lutrum
+  waxed_exposed_lutrum_block: Waxed Exposed Lutrum
+  weathered_lutrum_block: Weathered Lutrum
+  waxed_weathered_lutrum_block: Waxed Weathered Lutrum
+  oxidized_lutrum_block: Oxidised Lutrum
   waxed_oxidized_lutrum_block: Waxed Oxidised Lutrum
+  chiseled_lutrum: Chiselled Lutrum
+  waxed_chiseled_lutrum: Waxed Chiselled Lutrum
+  exposed_chiseled_lutrum: Exposed Chiselled Lutrum
+  waxed_exposed_chiseled_lutrum: Waxed Exposed Chiselled Lutrum
+  weathered_chiseled_lutrum: Weathered Chiselled Lutrum
+  waxed_weathered_chiseled_lutrum: Waxed Weathered Chiselled Lutrum
+  oxidized_chiseled_lutrum: Oxidised Chiselled Lutrum
   waxed_oxidized_chiseled_lutrum: Waxed Oxidised Chiselled Lutrum
+  lutrum_grate: Lutrum Grate
+  waxed_lutrum_grate: Waxed Lutrum Grate
+  exposed_lutrum_grate: Exposed Lutrum Grate
+  waxed_exposed_lutrum_grate: Waxed Exposed Lutrum Grate
+  weathered_lutrum_grate: Weathered Lutrum Grate
+  waxed_weathered_lutrum_grate: Waxed Weathered Lutrum Grate
+  oxidized_lutrum_grate: Oxidised Lutrum Grate
   waxed_oxidized_lutrum_grate: Waxed Oxidised Lutrum Grate
+  lutrum_plating: Lutrum Plating
+  waxed_lutrum_plating: Waxed Lutrum Plating
+  exposed_lutrum_plating: Exposed Lutrum Plating
+  waxed_exposed_lutrum_plating: Waxed Exposed Lutrum Plating
+  weathered_lutrum_plating: Weathered Lutrum Plating
+  waxed_weathered_lutrum_plating: Waxed Weathered Lutrum Plating
+  oxidized_lutrum_plating: Oxidised Lutrum Plating
   waxed_oxidized_lutrum_plating: Waxed Oxidised Lutrum Plating
+  lutrum_plating_stairs: Lutrum Plating Stairs
+  waxed_lutrum_plating_stairs: Waxed Lutrum Plating Stairs
+  exposed_lutrum_plating_stairs: Exposed Lutrum Plating Stairs
+  waxed_exposed_lutrum_plating_stairs: Waxed Exposed Lutrum Plating Stairs
+  weathered_lutrum_plating_stairs: Weathered Lutrum Plating Stairs
+  waxed_weathered_lutrum_plating_stairs: Waxed Weathered Lutrum Plating Stairs
+  oxidized_lutrum_plating_stairs: Oxidised Lutrum Plating Stairs
   waxed_oxidized_lutrum_plating_stairs: Waxed Oxidised Lutrum Plating Stairs
+  lutrum_plating_slab: Lutrum Plating Slab
+  waxed_lutrum_plating_slab: Waxed Lutrum Plating Slab
+  exposed_lutrum_plating_slab: Exposed Lutrum Plating Slab
+  waxed_exposed_lutrum_plating_slab: Waxed Exposed Lutrum Plating Slab
+  weathered_lutrum_plating_slab: Weathered Lutrum Plating Slab
+  waxed_weathered_lutrum_plating_slab: Waxed Weathered Lutrum Plating Slab
+  oxidized_lutrum_plating_slab: Oxidised Lutrum Plating Slab
   waxed_oxidized_lutrum_plating_slab: Waxed Oxidised Lutrum Plating Slab
+  lutrum_plating_pressure_plate: Lutrum Plating Pressure Plate
+  waxed_lutrum_plating_pressure_plate: Waxed Lutrum Plating Pressure Plate
+  exposed_lutrum_plating_pressure_plate: Exposed Lutrum Plating Pressure Plate
+  waxed_exposed_lutrum_plating_pressure_plate: Waxed Exposed Lutrum Plating Pressure Plate
+  weathered_lutrum_plating_pressure_plate: Weathered Lutrum Plating Pressure Plate
+  waxed_weathered_lutrum_plating_pressure_plate: Waxed Weathered Lutrum Plating Pressure Plate
+  oxidized_lutrum_plating_pressure_plate: Oxidised Lutrum Plating Pressure Plate
   waxed_oxidized_lutrum_plating_pressure_plate: Waxed Oxidised Lutrum Plating Pressure Plate
+  lutrum_plating_button: Lutrum Plating Button
+  waxed_lutrum_plating_button: Waxed Lutrum Plating Button
+  exposed_lutrum_plating_button: Exposed Lutrum Plating Button
+  waxed_exposed_lutrum_plating_button: Waxed Exposed Lutrum Plating Button
+  weathered_lutrum_plating_button: Weathered Lutrum Plating Button
+  waxed_weathered_lutrum_plating_button: Waxed Weathered Lutrum Plating Button
+  oxidized_lutrum_plating_button: Oxidised Lutrum Plating Button
   waxed_oxidized_lutrum_plating_button: Waxed Oxidised Lutrum Plating Button
+  lutrum_window: Lutrum Window
+  waxed_lutrum_window: Waxed Lutrum Window
+  exposed_lutrum_window: Exposed Lutrum Window
+  waxed_exposed_lutrum_window: Waxed Exposed Lutrum Window
+  weathered_lutrum_window: Weathered Lutrum Window
+  waxed_weathered_lutrum_window: Waxed Weathered Lutrum Window
+  oxidized_lutrum_window: Oxidised Lutrum Window
   waxed_oxidized_lutrum_window: Waxed Oxidised Lutrum Window
+  lutrum_pillar: Lutrum Pillar
+  waxed_lutrum_pillar: Waxed Lutrum Pillar
+  exposed_lutrum_pillar: Exposed Lutrum Pillar
+  waxed_exposed_lutrum_pillar: Waxed Exposed Lutrum Pillar
+  weathered_lutrum_pillar: Weathered Lutrum Pillar
+  waxed_weathered_lutrum_pillar: Waxed Weathered Lutrum Pillar
+  oxidized_lutrum_pillar: Oxidised Lutrum Pillar
   waxed_oxidized_lutrum_pillar: Waxed Oxidised Lutrum Pillar
+  lutrum_bars: Lutrum Bars
+  waxed_lutrum_bars: Waxed Lutrum Bars
+  exposed_lutrum_bars: Exposed Lutrum Bars
+  waxed_exposed_lutrum_bars: Waxed Exposed Lutrum Bars
+  weathered_lutrum_bars: Weathered Lutrum Bars
+  waxed_weathered_lutrum_bars: Waxed Weathered Lutrum Bars
+  oxidized_lutrum_bars: Oxidised Lutrum Bars
   waxed_oxidized_lutrum_bars: Waxed Oxidised Lutrum Bars
+  lutrum_door: Lutrum Door
+  waxed_lutrum_door: Waxed Lutrum Door
+  exposed_lutrum_door: Exposed Lutrum Door
+  waxed_exposed_lutrum_door: Waxed Exposed Lutrum Door
+  weathered_lutrum_door: Weathered Lutrum Door
+  waxed_weathered_lutrum_door: Waxed Weathered Lutrum Door
+  oxidized_lutrum_door: Oxidised Lutrum Door
   waxed_oxidized_lutrum_door: Waxed Oxidised Lutrum Door
+  lutrum_trapdoor: Lutrum Trapdoor
+  waxed_lutrum_trapdoor: Waxed Lutrum Trapdoor
+  exposed_lutrum_trapdoor: Exposed Lutrum Trapdoor
+  waxed_exposed_lutrum_trapdoor: Waxed Exposed Lutrum Trapdoor
+  weathered_lutrum_trapdoor: Weathered Lutrum Trapdoor
+  waxed_weathered_lutrum_trapdoor: Waxed Weathered Lutrum Trapdoor
+  oxidized_lutrum_trapdoor: Oxidised Lutrum Trapdoor
   waxed_oxidized_lutrum_trapdoor: Waxed Oxidised Lutrum Trapdoor
+  lutrum_bulb: Lutrum Bulb
+  waxed_lutrum_bulb: Waxed Lutrum Bulb
+  exposed_lutrum_bulb: Exposed Lutrum Bulb
+  waxed_exposed_lutrum_bulb: Waxed Exposed Lutrum Bulb
+  weathered_lutrum_bulb: Weathered Lutrum Bulb
+  waxed_weathered_lutrum_bulb: Waxed Weathered Lutrum Bulb
+  oxidized_lutrum_bulb: Oxidised Lutrum Bulb
   waxed_oxidized_lutrum_bulb: Waxed Oxidised Lutrum Bulb
+  lutrum_chain: Lutrum Chain
+  waxed_lutrum_chain: Waxed Lutrum Chain
+  exposed_lutrum_chain: Exposed Lutrum Chain
+  waxed_exposed_lutrum_chain: Waxed Exposed Lutrum Chain
+  weathered_lutrum_chain: Weathered Lutrum Chain
+  waxed_weathered_lutrum_chain: Waxed Weathered Lutrum Chain
+  oxidized_lutrum_chain: Oxidised Lutrum Chain
+  waxed_oxidized_lutrum_chain: Waxed Oxidised Lutrum Chain
+  lutrum_lantern: Lutrum Lantern
+  waxed_lutrum_lantern: Waxed Lutrum Lantern
+  exposed_lutrum_lantern: Exposed Lutrum Lantern
+  waxed_exposed_lutrum_lantern: Waxed Exposed Lutrum Lantern
+  weathered_lutrum_lantern: Weathered Lutrum Lantern
+  waxed_weathered_lutrum_lantern: Waxed Weathered Lutrum Lantern
+  oxidized_lutrum_lantern: Oxidised Lutrum Lantern
+  waxed_oxidized_lutrum_lantern: Waxed Oxidised Lutrum Lantern
+  lutrum_chest: Lutrum Chest
+  waxed_lutrum_chest: Waxed Lutrum Chest
+  exposed_lutrum_chest: Exposed Lutrum Chest
+  waxed_exposed_lutrum_chest: Waxed Exposed Lutrum Chest
+  weathered_lutrum_chest: Weathered Lutrum Chest
+  waxed_weathered_lutrum_chest: Waxed Weathered Lutrum Chest
+  oxidized_lutrum_chest: Oxidised Lutrum Chest
+  waxed_oxidized_lutrum_chest: Waxed Oxidised Lutrum Chest
+  lutrum_golem_statue: Lutrum Golem Statue
+  waxed_lutrum_golem_statue: Waxed Lutrum Golem Statue
+  exposed_lutrum_golem_statue: Exposed Lutrum Golem Statue
+  waxed_exposed_lutrum_golem_statue: Waxed Exposed Lutrum Golem Statue
+  weathered_lutrum_golem_statue: Weathered Lutrum Golem Statue
+  waxed_weathered_lutrum_golem_statue: Waxed Weathered Lutrum Golem Statue
+  oxidized_lutrum_golem_statue: Oxidised Lutrum Golem Statue
+  waxed_oxidized_lutrum_golem_statue: Waxed Oxidised Lutrum Golem Statue
   # Obdurium
   raw_obdurium_block: Block of Raw Obdurium
   obdurium_sheet_metal: Obdurium Sheet Metal
