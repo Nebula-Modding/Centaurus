@@ -19,18 +19,18 @@ public class CFoods {
             GOLDEN_AZURE_ROOT = new FoodProperties.Builder()
                 .nutrition(3)
                 .saturationModifier(0.8F)
-                .effect(new MobEffectInstance(MobEffects.REGENERATION, 100, 0), 1.0F)
-                .effect(new MobEffectInstance(MobEffects.ABSORPTION, 2000, 0), 1.0F)
-                .effect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 100, 1), 0.2F)
+                .effect(() -> new MobEffectInstance(MobEffects.REGENERATION, 100, 0), 1.0F)
+                .effect(() -> new MobEffectInstance(MobEffects.ABSORPTION, 2000, 0), 1.0F)
+                .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 100, 1), 0.2F)
                 .alwaysEdible()
                 .build(),
             ENCHANTED_GOLDEN_AZURE_ROOT = new FoodProperties.Builder()
                 .nutrition(3)
                 .saturationModifier(0.8F)
-                .effect(new MobEffectInstance(MobEffects.REGENERATION, 400, 0), 1.0F)
-                .effect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 400, 1), 1.0F)
-                .effect(new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 2400, 0), 1.0F)
-                .effect(new MobEffectInstance(MobEffects.ABSORPTION, 1800, 2), 1.0F)
+                .effect(() -> new MobEffectInstance(MobEffects.REGENERATION, 400, 0), 1.0F)
+                .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 400, 1), 1.0F)
+                .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 2400, 0), 1.0F)
+                .effect(() -> new MobEffectInstance(MobEffects.ABSORPTION, 1800, 2), 1.0F)
                 .alwaysEdible()
                 .build();
     // endregion
@@ -40,7 +40,7 @@ public class CFoods {
             FLESH = new FoodProperties.Builder()
                 .nutrition(4)
                 .saturationModifier(0.2F)
-                .effect(new MobEffectInstance(MobEffects.HUNGER, 600, 0), 0.3F)
+                .effect(() -> new MobEffectInstance(MobEffects.HUNGER, 600, 0), 0.3F)
                 .build(),
             COOKED_FLESH = new FoodProperties.Builder()
                     .nutrition(8)
@@ -49,7 +49,7 @@ public class CFoods {
             VEIN_STALK = new FoodProperties.Builder()
                 .nutrition(-4)
                 .saturationModifier(0F)
-                .effect(new MobEffectInstance(MobEffects.REGENERATION, 60, 1), 1.0F)
+                .effect(() -> new MobEffectInstance(MobEffects.REGENERATION, 60, 1), 1.0F)
                 .alwaysEdible()
                 .build();
     // endregion
