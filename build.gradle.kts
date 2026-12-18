@@ -4,7 +4,7 @@ plugins {
     id("java-library")
     id("maven-publish")
     id("idea")
-    id("earth.terrarium.cloche") version "0.18.15"
+    id("earth.terrarium.cloche") version "0.19.16"
     id("me.fallenbreath.yamlang") version "1.5.0"
 }
 
@@ -75,8 +75,6 @@ cloche {
     neoforge("21:1") {
         minecraftVersion = "1.21.1"
         loaderVersion = p("neo_21.1_version")
-
-        dependsOn(common("21:x"))
 
         data()
 
